@@ -1,0 +1,33 @@
+--- a/gmm.py
++++ b/gmm.py
+@@ -783,21 +783,22 @@
+                 di += 1
+             if di >= len(donors):
+                 break
+-            a = donors[di]
+             if used[j]:
+                 continue
++            a = donors[di]
+             if a == j:
+-                if di + 1 >= len(donors):
+-                    break
+-                a = donors[di + 1]
+-                if used[a]:
++                # the cheapest candidate is itself the best remaining donor: try the next unused donor for it,
++                # and if that fails go on to the next candidate, for which j is still available as a donor
++                dj = di + 1
++                while dj < len(donors) and used[donors[dj]]:
++                    dj += 1
++                if dj >= len(donors) or G[donors[dj]] <= Cost[j]:
+                     continue
+-            if G[a] <= Cost[j]:
++                a = donors[dj]
++            elif G[a] <= Cost[j]:
+                 break
+             used[j] = used[a] = True
+             made.append((j, a))
+-            if a == donors[di]:
+-                di += 1
+         self.log.append((int(step), len(made), int((G > 0).sum()), float(np.median(Cost)),
+                          float(np.median(G[np.isfinite(G)])) if np.isfinite(G).any() else 0.0))
+         self.last_splits = []

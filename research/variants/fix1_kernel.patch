@@ -1,0 +1,11 @@
+--- a/gmmk.cpp
++++ b/gmmk.cpp
+@@ -210,7 +210,7 @@
+                             for (int k = 0; k < K; k++) {
+                                 const double r = l[k];
+                                 const double pol = r * r * (0.5 + r * (1.0 / 3 + r * (0.25 + r * (0.2 + r * (1.0 / 6 + r / 7)))));
+-                                g0[k] += (r > 1e-6 && r < 0.05) ? pol : 0.0;
++                                g0[k] += (r > 1e-6 && r < 0.05 && k != top) ? pol : 0.0;   // the top entry is added once, below
+                                 big += r >= 0.05 ? 1 : 0;
+                             }
+                             if (big > (l[top] >= 0.05 ? 1 : 0)) {

@@ -1,0 +1,7 @@
+# Versions used for the experiments (Python 3.12, g++ 9.4 for the C++ kernel)
+numpy==2.5.4
+scipy==1.18.1          # the kernel takes dgemm from SciPy's BLAS
+scikit-learn==1.9.1    # k-means++ seeding of one baseline arm; the check of exact EM against GaussianMixture
+faiss-cpu==1.16.0      # e-means (baseline A) and its recipe; not needed to fit a mixture
+matplotlib==3.11.2     # figures only
+h5py                   # only to read the GloVe file of ann-benchmarks

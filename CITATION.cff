@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the paper and this repository."
+title: "miniREM (mini-batch revival EM) for Gaussian mixtures: code, protocol and run records"
+authors:
+  - family-names: Weiss
+    given-names: Eyal
+    affiliation: "Robotics Institute, Carnegie Mellon University"
+    orcid: "https://orcid.org/0000-0003-0508-6213"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/eyal-weiss/minirem"
+preferred-citation:
+  type: article
+  title: "miniREM: a few-pass EM algorithm for Gaussian mixtures"
+  authors:
+    - family-names: Weiss
+      given-names: Eyal
+      orcid: "https://orcid.org/0000-0003-0508-6213"
+  year: 2026
+  notes: "arXiv identifier to be added"
