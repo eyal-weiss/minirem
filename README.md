@@ -16,6 +16,13 @@ miniREM (mini-batch revival EM) fits a diagonal Gaussian mixture in a fixed, sma
 
 The only input besides the data and the number of components is the number of passes.
 
+<a href="docs/minirem_vs_em.mp4"><img src="docs/figures/video_frame.png" width="440" alt="Two maps of one million places on Earth with the ellipses of 64 fitted components: EM after 43 passes above, miniREM after 2 passes below, and their held-out likelihood curves"></a>
+
+*Video, 30 seconds: [docs/minirem_vs_em.mp4](docs/minirem_vs_em.mp4) (the picture is a frame of it). Exact EM and miniREM
+fit a mixture with 64 components to one million places on Earth from the same random start: EM stops after 43 passes,
+miniREM is done after 2. The video is an illustration, not one of the paper's experiments, and its run is not among the
+records in `results/`. Data: [GeoNames](https://www.geonames.org), CC BY 4.0.*
+
 ![Passes needed by exact EM and by miniREM on every dataset](docs/figures/passes.png)
 
 *Passes over the training data needed by exact EM to meet scikit-learn's stopping rule (blue) and by miniREM to reach
@@ -102,6 +109,7 @@ and `results/corrected_rerun.jsonl.gz` the reruns.
 - `docs/technical_report.pdf`: how the method was developed: what was tried and dropped, how the baselines were tuned,
   every change after the protocol was frozen, and the two defects found in the code after the experiments. Read it to understand the
   released records.
+- `docs/minirem_vs_em.mp4`: the video above.
 - `docs/protocol.md`: the experimental protocol, frozen before the held-out datasets were run, with every change made
   after the freeze. `docs/DATA.md`: where each dataset comes from and how it was prepared (no dataset is redistributed).
 - `AGENTS.md`: instructions for an AI coding agent that runs the code for you.
