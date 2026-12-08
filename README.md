@@ -1,7 +1,7 @@
 # miniREM: mini-batch revival EM for Gaussian mixtures
 
-Code, protocol and run records for the paper *miniREM: a few-pass EM algorithm for Gaussian mixtures* (Eyal Weiss, 2026).
-**The paper will appear on arXiv; this README will then link it.**
+Code, protocol and run records for the paper *miniREM: a few-pass EM algorithm for Gaussian mixtures*
+(Eyal Weiss, 2026; [arXiv:2612.11252](https://arxiv.org/abs/2612.11252)).
 
 Exact EM for a Gaussian mixture reads the whole dataset at every iteration and needs tens to hundreds of such passes.
 miniREM (mini-batch revival EM) fits a diagonal Gaussian mixture in a fixed, small number of passes, with nothing to tune:
@@ -113,12 +113,17 @@ Third-party notices: `NOTICE`.
 
 ## Citation
 
+If you use this code or its results, please cite the paper ([arXiv:2612.11252](https://arxiv.org/abs/2612.11252)):
+
 ```bibtex
 @misc{weiss2026minirem,
-  title  = {{miniREM}: a few-pass {EM} algorithm for {G}aussian mixtures},
-  author = {Weiss, Eyal},
-  year   = {2026},
-  note   = {arXiv identifier to be added}
+  title         = {{miniREM}: a few-pass {EM} algorithm for {G}aussian mixtures},
+  author        = {Weiss, Eyal},
+  year          = {2026},
+  eprint        = {2612.11252},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.11252}
 }
 ```
 

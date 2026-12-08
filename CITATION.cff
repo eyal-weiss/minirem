@@ -17,4 +17,6 @@ preferred-citation:
       given-names: Eyal
       orcid: "https://orcid.org/0000-0003-0508-6213"
   year: 2026
-  notes: "arXiv identifier to be added"
+  journal: "arXiv preprint arXiv:2612.11252"
+  url: "https://arxiv.org/abs/2612.11252"
+  doi: 10.48550/arXiv.2612.11252
