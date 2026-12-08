@@ -1,6 +1,6 @@
 This repository is released under the MIT License (see LICENSE), Copyright (c) 2026 Eyal Weiss.
 
-Parts of the code reproduce constants and behaviour of code under the following license:
+Parts of the code reproduce constants and behavior of code under the following license:
 
   FAISS (https://github.com/facebookresearch/faiss), version 1.16.0, in particular the e-means driver
   faiss/contrib/e_means/base.py. code/fewpass_gmm.py reimplements its batch-size and step-size laws, the
@@ -25,4 +25,4 @@ Parts of the code reproduce constants and behaviour of code under the following 
   COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-The datasets are not redistributed. Their sources and licences are listed in docs/DATA.md.
+The datasets are not redistributed. Their sources and licenses are listed in docs/DATA.md.

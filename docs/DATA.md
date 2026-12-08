@@ -13,7 +13,7 @@ No dataset is redistributed here. `research/datasets.py` reads `$GMM_DATA/<name>
 
 ## Tabular datasets
 
-Prepared with the scripts of the earlier e-means study, which are public: `research/datasets.py` and `research/datasets_extra.py` in https://github.com/eyal-weiss/emeans-net-gain-revival. Their protocol: parse; one-hot encode categorical text columns (KDD only); remove exact duplicate rows; hold out 20,000 random rows (RandomState(1234)), of which the second half (10,000 rows) is the test set used here; standardise each feature with training statistics (names ending in `_z`); MNIST pixels are divided by 255 with no per-feature scaling (`mnist_255`).
+Prepared with the scripts of the earlier e-means study, which are public: `research/datasets.py` and `research/datasets_extra.py` in https://github.com/eyal-weiss/emeans-net-gain-revival. Their protocol: parse; one-hot encode categorical text columns (KDD only); remove exact duplicate rows; hold out 20,000 random rows (RandomState(1234)), of which the second half (10,000 rows) is the test set used here; standardize each feature with training statistics (names ending in `_z`); MNIST pixels are divided by 255 with no per-feature scaling (`mnist_255`).
 
 | Name | Source | Rows (train / held-out), d | Used as |
 |---|---|---|---|

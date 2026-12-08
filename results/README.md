@@ -19,14 +19,14 @@ One JSON object per line, one line per run, gzip-compressed.
 |---|---|
 | `dataset`, `K`, `seed`, `spec` | The run: dataset as `research/datasets.py` names it, number of components, seed, arm with its options |
 | `code` | Hash of the four engine files (`research/MANIFEST.md`) |
-| `passes_total` | Passes over the training rows, initialisation included (`passes_engine` counted by the kernel, `passes_extra` for passes made outside it) |
+| `passes_total` | Passes over the training rows, initialization included (`passes_engine` counted by the kernel, `passes_extra` for passes made outside it) |
 | `curve` | Evaluation points. Each has `tag` (`final`, or `em12` for EM iteration 12), `passes`, `test_ll` (mean log-likelihood per held-out row), `trainsub_ll` (the same on a fixed 100,000-row subsample of the training rows), and diagnostics |
 | `result` | Arm-specific: number of updates, number of moves (`n_splits`), batch size, peak step |
 | `n`, `n_test`, `d`, `reg` | Training rows, held-out rows, dimension, variance floor |
 | `secs_estep`, `secs_per_pass`, `secs_wall`, `load_before`, `load_after` | Timings and the host's load average; only the timing runs are clean |
 | `host`, `threads`, `stage` | Machine (`host_a` or `host_b`), threads, campaign stage. The records of a file are in the order in which the runs were made; the date and hour of a run are not published |
 
-Log-likelihoods are in nats per row, on data centred and scaled by one global scalar to unit average variance.
+Log-likelihoods are in nats per row, on data centered and scaled by one global scalar to unit average variance.
 
 ```python
 import gzip, json

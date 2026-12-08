@@ -3,7 +3,7 @@
   python make_holdout.py <data root> <source> <new name> [--l2]
 
 <source> is a dataset directory under the data root (its train.npy is split; its own test rows are not
-used) or an ann-benchmarks HDF5 file (dataset "train"). --l2 normalises every row to unit length first
+used) or an ann-benchmarks HDF5 file (dataset "train"). --l2 normalizes every row to unit length first
 (Flash-GMM's preprocessing of GloVe-100). Same construction as sift950k (make_sift950k.py).
 """
 import json, os, sys

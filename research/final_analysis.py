@@ -232,7 +232,7 @@ def fd(x, se=None):
     return s
 
 
-def analyse(cells):
+def analyze(cells):
     A = {}
     for ck in ORDER:
         if ck not in cells:
@@ -387,7 +387,7 @@ def md_tables(A, nrec, src):
 if __name__ == "__main__":
     src = sys.argv[1]
     cells, nrec = load(src)
-    A = analyse(cells)
+    A = analyze(cells)
     if "--md" in sys.argv:
         out = sys.argv[sys.argv.index("--md") + 1]
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)

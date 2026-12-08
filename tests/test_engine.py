@@ -100,7 +100,7 @@ def _emeans_pair(X, rows, K, T, tau, seed, split_eps=None):
     p0 = gmm.init_from_rows(X, rows, np.ones(128), 1e-6)
     pf, pe, info = gmm.stream_em(eng, X, p0, 1e-6, epoch_rows=er, batch=B,
                                  alpha_fn=lambda t: _scheduled_alpha(a0, t, total), tau=tau,
-                                 seed=seed, hard=True, use_faiss=True, late="keep",      # the library keeps the closing sums of a revived centre
+                                 seed=seed, hard=True, use_faiss=True, late="keep",      # the library keeps the closing sums of a revived center
                                  split_eps=1e-4 if split_eps is None else split_eps)
     assert info["steps"] == em.recipe["total_steps"]
     return em, cent, pf, info, B, a0

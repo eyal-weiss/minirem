@@ -9,7 +9,7 @@ The code as it produced the paper's runs. Nothing here is needed to use the meth
 | `gmm.py` | Exact EM, online EM, incremental EM, variance-reduced stochastic EM, the method (`stream_em`), the revival rules (`NetGain` and the size rule), the closing step, evaluation |
 | `gmmk.cpp`, `build.sh` | The E-step kernel shared by every arm (double precision; results do not depend on the number of threads) |
 | `run.py` | The experiment driver: one JSON line per run. Arms are written `name:option=value,...`, joined by `+` |
-| `datasets.py` | Loading and preparation: held-out split, centring, scaling to unit average variance, PCA fitted on training rows |
+| `datasets.py` | Loading and preparation: held-out split, centering, scaling to unit average variance, PCA fitted on training rows |
 
 Every record stores, in its field `code`, the first 16 hex digits of the SHA-256 of these four files concatenated
 (`gmm.py`, `run.py`, `datasets.py`, `gmmk.cpp`). `MANIFEST.md` lists the hashes. Do not edit the four files if you want
