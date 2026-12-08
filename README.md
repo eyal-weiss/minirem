@@ -1,5 +1,7 @@
 # miniREM: mini-batch revival EM for Gaussian mixtures
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24986274.svg)](https://doi.org/10.5281/zenodo.24986274)
+
 Code, protocol and run records for the paper *miniREM: a few-pass EM algorithm for Gaussian mixtures*
 (Eyal Weiss, 2026; [arXiv:2612.11252](https://arxiv.org/abs/2612.11252)).
 
@@ -112,6 +114,9 @@ mixture counterpart of [net-gain revival for e-means](https://github.com/eyal-we
 Third-party notices: `NOTICE`.
 
 ## Citation
+
+The code and data are archived on Zenodo: version 1.0.1, [10.5281/zenodo.24986275](https://doi.org/10.5281/zenodo.24986275);
+all versions, [10.5281/zenodo.24986274](https://doi.org/10.5281/zenodo.24986274).
 
 If you use this code or its results, please cite the paper ([arXiv:2612.11252](https://arxiv.org/abs/2612.11252)):
 
